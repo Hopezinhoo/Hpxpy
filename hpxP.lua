@@ -160,7 +160,7 @@ Converted["_usersLabel"].Size = UDim2.new(0, 62, 0, 30)
 Converted["_usersLabel"].Name = "usersLabel"
 Converted["_usersLabel"].Parent = Converted["_configUS"]
 
-Converted["_username"].Font = Enum.Font.Unknown
+Converted["_username"].Font = Enum.Font.LuckiestGuy
 Converted["_username"].RichText = true
 Converted["_username"].Text = "player name"
 Converted["_username"].TextColor3 = Color3.fromRGB(255, 255, 255)
@@ -268,7 +268,7 @@ Converted["_TextButton"].Position = UDim2.new(2.62941146, 0, -1.08000004, 0)
 Converted["_TextButton"].Size = UDim2.new(0, 232, 0, 26)
 Converted["_TextButton"].Parent = Converted["_movi"]
 
-Converted["_BindButton"].Font = Enum.Font.Unknown
+Converted["_BindButton"].Font = Enum.Font.LuckiestGuy
 Converted["_BindButton"].Text = ""
 Converted["_BindButton"].TextColor3 = Color3.fromRGB(245.00001579523087, 197.00001865625381, 255)
 Converted["_BindButton"].TextSize = 14
@@ -290,7 +290,7 @@ Converted["_menu"].Size = UDim2.new(0, 697, 0, 515)
 Converted["_menu"].Name = "menu"
 Converted["_menu"].Parent = Converted["_mainFrame"]
 
-Converted["_MoviButton"].Font = Enum.Font.Unknown
+Converted["_MoviButton"].Font = Enum.Font.LuckiestGuy
 Converted["_MoviButton"].Text = "movimento"
 Converted["_MoviButton"].TextColor3 = Color3.fromRGB(255, 170.0000050663948, 255)
 Converted["_MoviButton"].TextSize = 20
@@ -308,7 +308,7 @@ Converted["_MoviButton"].Parent = Converted["_menu"]
 Converted["_UIListLayout"].SortOrder = Enum.SortOrder.LayoutOrder
 Converted["_UIListLayout"].Parent = Converted["_menu"]
 
-Converted["_animaButton"].Font = Enum.Font.Unknown
+Converted["_animaButton"].Font = Enum.Font.LuckiestGuy
 Converted["_animaButton"].Text = "animações"
 Converted["_animaButton"].TextColor3 = Color3.fromRGB(255, 170.0000050663948, 255)
 Converted["_animaButton"].TextSize = 20
@@ -324,7 +324,7 @@ Converted["_animaButton"].Size = UDim2.new(0, 170, 0, 50)
 Converted["_animaButton"].Name = "animaButton"
 Converted["_animaButton"].Parent = Converted["_menu"]
 
-Converted["_ConfigButton"].Font = Enum.Font.Unknown
+Converted["_ConfigButton"].Font = Enum.Font.LuckiestGuy
 Converted["_ConfigButton"].Text = "CONFIG"
 Converted["_ConfigButton"].TextColor3 = Color3.fromRGB(255, 170.0000050663948, 255)
 Converted["_ConfigButton"].TextSize = 20
@@ -339,7 +339,7 @@ Converted["_ConfigButton"].Size = UDim2.new(0, 170, 0, 50)
 Converted["_ConfigButton"].Name = "ConfigButton"
 Converted["_ConfigButton"].Parent = Converted["_menu"]
 
-Converted["_vipButton"].Font = Enum.Font.Unknown
+Converted["_vipButton"].Font = Enum.Font.LuckiestGuy
 Converted["_vipButton"].Text = "vip"
 Converted["_vipButton"].TextColor3 = Color3.fromRGB(255, 247.00000047683716, 17.00000088661909)
 Converted["_vipButton"].TextSize = 20
@@ -355,7 +355,7 @@ Converted["_vipButton"].Size = UDim2.new(0, 170, 0, 50)
 Converted["_vipButton"].Name = "vipButton"
 Converted["_vipButton"].Parent = Converted["_menu"]
 
-Converted["_stalkerButton"].Font = Enum.Font.Unknown
+Converted["_stalkerButton"].Font = Enum.Font.LuckiestGuy
 Converted["_stalkerButton"].Text = "stalker"
 Converted["_stalkerButton"].TextColor3 = Color3.fromRGB(255, 170.0000050663948, 255)
 Converted["_stalkerButton"].TextSize = 20
